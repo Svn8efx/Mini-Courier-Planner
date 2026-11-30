@@ -32,7 +32,7 @@ def run():
 
     print("=" * 66)
     print("        COURIER ROUTE & PACKING OPTIMIZER")
-    print("        Bhowmik Vij | Roll No. 2501010195")
+    print("        Anish Kumar JHA | Roll No. 2501010273")
     print("=" * 66)
 
     ordered = merge_sort_parcels(parcels)
